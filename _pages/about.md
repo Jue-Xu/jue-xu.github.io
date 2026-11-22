@@ -28,7 +28,12 @@ I earned a masterâ€™s degree in CS from the University of Maryland and a masterâ
 My research interests lie in the fundamental interplay between physics and computer science.
 My work includes quantum simulation, classical simulation, and the complexity of quantum algorithms.
 Recently, I am particularly interested in using AI to automate scientific research,
-i.e., identify, develop, and verify practical quantum advantage.
+i.e., identify, develop, and verify practical quantum advantage or speedup.
+
+Update: I am on the job market for postdoc positions starting in Summer 2027. 
+I am also open to industry jobs.
+Please reach out if you have interest in my work.
+
 <!-- I am also interested in the formalism of quantum computation. -->
 <!-- Please feel free to email me if you would like to discuss any potential project. -->
 <!-- I am interested in quantum computation models, quantum information, and quantum complexity, especially the fundamental interplay between physics and computer science.  -->
