@@ -31,8 +31,8 @@ Recently, I am particularly interested in using AI to automate scientific resear
 i.e., identify, develop, and verify practical quantum advantage or speedup.
 
 Update: I am on the job market for postdoc positions starting in Summer 2027. 
-I am also open to industry jobs.
-Please reach out if you have interest in my work.
+Meanwhile, I am also open to quantum industry and AI4Science labs.
+<!-- Please reach out if you have interest in my work. -->
 
 <!-- I am also interested in the formalism of quantum computation. -->
 <!-- Please feel free to email me if you would like to discuss any potential project. -->
